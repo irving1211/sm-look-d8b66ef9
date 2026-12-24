@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper.BLaRHnq6.js";window.smQr=async t=>(await e(async()=>{let{renderSVG:e}=await import(`./dist.BJrmHKyY.js`);return{renderSVG:e}},[])).renderSVG(t,{border:2});

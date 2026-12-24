@@ -20,7 +20,7 @@ const ga4Hosts = ["smeredithplumbing.com","www.smeredithplumbing.com"];
             page_location: (function () {
               try {
                 var u = new URL(location.href);
-                ['lead', 'svc', 'src', 'ha', 'town_other', 'status'].forEach(function (k) { u.searchParams.delete(k); });
+                ['lead', 'svc', 'src', 'ha', 'town_other', 'status'].forEach(function (k) { u.searchParams.delete(k); }); u.hash = '';
                 return u.toString();
               } catch (e) { return location.href; }
             })(),
