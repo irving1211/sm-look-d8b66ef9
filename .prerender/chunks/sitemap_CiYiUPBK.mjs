@@ -1,0 +1,333 @@
+import { t as __exportAll } from "./rolldown-runtime_D8jQpDG7.mjs";
+import { t as services_default } from "./services_BgeiwOXg.mjs";
+import { n as liveStories, t as isPrivacyPublished } from "./privacy_Cva92IsR.mjs";
+import { t as areas_default } from "./areas_B0P7LeZ6.mjs";
+// src/lastmod.json
+var lastmod_default = {
+	"/": {
+		"hash": "a3aaee17b3b7418f",
+		"date": "2026-12-16"
+	},
+	"/heating/": {
+		"hash": "9d54b7400a09fa74",
+		"date": "2026-12-16"
+	},
+	"/commercial/": {
+		"hash": "a231a6143be2b519",
+		"date": "2026-12-16"
+	},
+	"/services/": {
+		"hash": "b091f0ce314f4e2e",
+		"date": "2026-12-16"
+	},
+	"/services/emergency-plumbing/": {
+		"hash": "2d75a6e4160efbbd",
+		"date": "2026-12-16"
+	},
+	"/services/water-heater-replacement/": {
+		"hash": "56c008cde7c4b732",
+		"date": "2026-12-16"
+	},
+	"/services/boiler-service/": {
+		"hash": "cec30fad6855ce4d",
+		"date": "2026-12-16"
+	},
+	"/services/oil-to-gas-conversion/": {
+		"hash": "416e7b9c8d7e90bf",
+		"date": null
+	},
+	"/services/no-heat-emergency/": {
+		"hash": "4729ad3cd8d95bab",
+		"date": "2026-12-16"
+	},
+	"/services/boiler-replacement/": {
+		"hash": "3b7daed77838f80e",
+		"date": "2026-12-16"
+	},
+	"/services/indirect-water-heaters/": {
+		"hash": "726e07db6c5b05a6",
+		"date": "2026-12-16"
+	},
+	"/services/radiators-baseboard-heat/": {
+		"hash": "29bc3a81486ff290",
+		"date": "2026-12-16"
+	},
+	"/services/steam-boiler-heating/": {
+		"hash": "14ceb741bf16cc18",
+		"date": "2026-12-16"
+	},
+	"/services/gas-installation/": {
+		"hash": "644d11f6abfa934c",
+		"date": "2026-12-16"
+	},
+	"/services/kitchen-bath-remodels/": {
+		"hash": "0308af6492d7118b",
+		"date": "2026-12-16"
+	},
+	"/services/new-construction-plumbing/": {
+		"hash": "1a084fb00457b8b0",
+		"date": "2026-12-16"
+	},
+	"/services/water-heater-repair/": {
+		"hash": "c1c29ffb347e7458",
+		"date": null
+	},
+	"/services/sump-pump-ejector-pumps/": {
+		"hash": "fc679581098d5695",
+		"date": "2026-12-16"
+	},
+	"/services/leak-and-pipe-repair/": {
+		"hash": "510fb4c9b8fbd3e5",
+		"date": "2026-12-16"
+	},
+	"/services/general-plumbing/": {
+		"hash": "428601348c01f886",
+		"date": "2026-12-16"
+	},
+	"/services/restaurant-plumbing-grease-traps/": {
+		"hash": "6e446c93d784b003",
+		"date": "2026-12-16"
+	},
+	"/services/laundromat-plumbing/": {
+		"hash": "a5854ce33a17d8a1",
+		"date": "2026-12-16"
+	},
+	"/services/apartment-building-plumbing/": {
+		"hash": "647b1cb9406ee739",
+		"date": "2026-12-16"
+	},
+	"/services/electric-boilers/": {
+		"hash": "9d39d1aa6836ef3f",
+		"date": "2026-12-16"
+	},
+	"/services/electric-water-heaters/": {
+		"hash": "a00dd09b1780f4e8",
+		"date": "2026-12-16"
+	},
+	"/areas/saugus/": {
+		"hash": "a8c233125a86ff87",
+		"date": "2026-12-16"
+	},
+	"/areas/lynn/": {
+		"hash": "8662b99dca261602",
+		"date": "2026-12-16"
+	},
+	"/areas/revere/": {
+		"hash": "f944335c939eb2a8",
+		"date": "2026-12-16"
+	},
+	"/areas/malden/": {
+		"hash": "99e1800b549779ee",
+		"date": "2026-12-16"
+	},
+	"/areas/melrose/": {
+		"hash": "98d12038f6a77ffa",
+		"date": "2026-12-16"
+	},
+	"/areas/wakefield/": {
+		"hash": "21f7aef96a54caac",
+		"date": "2026-12-16"
+	},
+	"/areas/peabody/": {
+		"hash": "4a9e91263e4b91d6",
+		"date": "2026-12-16"
+	},
+	"/areas/stoneham/": {
+		"hash": "ce421e887c194d29",
+		"date": "2026-12-16"
+	},
+	"/areas/everett/": {
+		"hash": "cba988698c25ef58",
+		"date": "2026-12-16"
+	},
+	"/areas/somerville/": {
+		"hash": "f693182eb4cce8fa",
+		"date": "2026-12-16"
+	},
+	"/areas/boston/": {
+		"hash": "6bf36a05e32b7727",
+		"date": "2026-12-16"
+	},
+	"/areas/lexington/": {
+		"hash": "cec4d4eebaaaae82",
+		"date": "2026-12-16"
+	},
+	"/areas/tewksbury/": {
+		"hash": "28390164ea9eef4b",
+		"date": "2026-12-16"
+	},
+	"/areas/haverhill/": {
+		"hash": "a77c2ac045e31e8b",
+		"date": "2026-12-16"
+	},
+	"/service-area/": {
+		"hash": "880d80b73e30a354",
+		"date": null
+	},
+	"/work/": {
+		"hash": "6bec26909ce89978",
+		"date": "2026-12-18"
+	},
+	"/work/bathroom-ejector-pump-replacement-sewage-leak/": {
+		"hash": "56cc11a108d653b3",
+		"date": "2026-12-18"
+	},
+	"/work/gas-to-heat-pump-water-heater-conversion/": {
+		"hash": "4b80f92cc91c3c85",
+		"date": "2026-12-18"
+	},
+	"/work/indirect-tank-ruptured-coil-relief-valve/": {
+		"hash": "6374ce2c3c5e6d64",
+		"date": "2026-12-18"
+	},
+	"/work/lynn-new-home-plumbing-upgrades/": {
+		"hash": "5a1f80ea7feca511",
+		"date": "2026-12-18"
+	},
+	"/work/lynn-navien-combi-boiler-repair/": {
+		"hash": "54859f7dbe4ff3c5",
+		"date": "2026-12-18"
+	},
+	"/work/basement-laundry-ejector-pump/": {
+		"hash": "e36a63e7467374bb",
+		"date": "2026-12-18"
+	},
+	"/work/indirect-water-heater-circulator-burned-out/": {
+		"hash": "f9320e28e44f8d02",
+		"date": "2026-12-18"
+	},
+	"/work/revere-emergency-water-heater-replacement/": {
+		"hash": "860bf0585ea3b16a",
+		"date": "2026-12-18"
+	},
+	"/work/saugus-half-bath-water-main-upgrade/": {
+		"hash": "14740978c6e38d6e",
+		"date": "2026-12-18"
+	},
+	"/work/saugus-kitchen-sink-disposal-repair/": {
+		"hash": "98abbd0ebe5403ed",
+		"date": "2026-12-18"
+	},
+	"/work/saugus-saddle-valve-leak-under-sink/": {
+		"hash": "fcc322bcb5998f93",
+		"date": "2026-12-18"
+	},
+	"/work/somerville-two-family-remodel-plumbing/": {
+		"hash": "2fb08a6d946abc5f",
+		"date": "2026-12-18"
+	},
+	"/work/stoneham-second-floor-bathroom-addition/": {
+		"hash": "cc0d190d9819d75f",
+		"date": "2026-12-18"
+	},
+	"/about/": {
+		"hash": "8be25859fb2cc69e",
+		"date": null
+	},
+	"/contact/": {
+		"hash": "6a5fa8d5160ffe36",
+		"date": "2026-12-16"
+	},
+	"/privacy/": {
+		"hash": "9580b287a612968c",
+		"date": null
+	}
+};
+// src/pages/sitemap.xml.ts
+var sitemap_xml_exports = /* @__PURE__ */ __exportAll({ GET: () => GET });
+var dateFor = (loc) => lastmod_default[new URL(loc).pathname]?.date ?? null;
+var GET = ({ site }) => {
+	const base = (Object.assign({
+		"ASSETS_PREFIX": void 0,
+		"BASE_URL": "/sm-look-d8b66ef9/",
+		"DEV": false,
+		"MODE": "production",
+		"PROD": true,
+		"SITE": "https://irving1211.github.io",
+		"SSR": true
+	}, { _: "/c/Users/Irving/AppData/Local/Programs/node-v24.21.0-win-x64/node.exe" }).BASE_URL || "/").replace(/\/$/, "");
+	const origin = (site?.toString() || "https://smeredithplumbing.com").replace(/\/$/, "");
+	const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+` + [
+		{
+			loc: `${origin}${base}/`,
+			priority: "1.0",
+			changefreq: "weekly"
+		},
+		{
+			loc: `${origin}${base}/heating/`,
+			priority: "0.9",
+			changefreq: "monthly"
+		},
+		{
+			loc: `${origin}${base}/commercial/`,
+			priority: "0.9",
+			changefreq: "monthly"
+		},
+		{
+			loc: `${origin}${base}/services/`,
+			priority: "0.9",
+			changefreq: "monthly"
+		},
+		...services_default.map((s) => ({
+			loc: `${origin}${base}/services/${s.slug}/`,
+			priority: "0.9",
+			changefreq: "monthly"
+		})),
+		...areas_default.map((a) => ({
+			loc: `${origin}${base}/areas/${a.slug}/`,
+			priority: "0.8",
+			changefreq: "monthly"
+		})),
+		{
+			loc: `${origin}${base}/service-area/`,
+			priority: "0.8",
+			changefreq: "monthly"
+		},
+		{
+			loc: `${origin}${base}/work/`,
+			priority: "0.7",
+			changefreq: "monthly"
+		},
+		...liveStories().map((s) => ({
+			loc: `${origin}${base}/work/${s.slug}/`,
+			priority: "0.7",
+			changefreq: "yearly"
+		})),
+		{
+			loc: `${origin}${base}/about/`,
+			priority: "0.7",
+			changefreq: "monthly"
+		},
+		{
+			loc: `${origin}${base}/contact/`,
+			priority: "0.7",
+			changefreq: "monthly"
+		},
+		...isPrivacyPublished(Object.assign({
+			"ASSETS_PREFIX": void 0,
+			"BASE_URL": "/sm-look-d8b66ef9/",
+			"DEV": false,
+			"MODE": "production",
+			"PROD": true,
+			"SITE": "https://irving1211.github.io",
+			"SSR": true
+		}, { _: "/c/Users/Irving/AppData/Local/Programs/node-v24.21.0-win-x64/node.exe" })) ? [{
+			loc: `${origin}${base}/privacy/`,
+			priority: "0.3",
+			changefreq: "yearly"
+		}] : []
+	].map((u) => `  <url>
+    <loc>${u.loc}</loc>
+${dateFor(u.loc) ? `    <lastmod>${dateFor(u.loc)}</lastmod>
+` : ""}    <changefreq>${u.changefreq}</changefreq>
+    <priority>${u.priority}</priority>
+  </url>`).join("\n") + `
+</urlset>
+`;
+	return new Response(xml, { headers: { "Content-Type": "application/xml" } });
+};
+// \0virtual:astro:page:src/pages/sitemap.xml@_@ts
+var page = () => sitemap_xml_exports;
+export { page };
